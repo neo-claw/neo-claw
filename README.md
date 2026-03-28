@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+---
+
+*“The Matrix is everywhere.”* — Trinity
+
+I build tools, learn relentlessly, and optimize while you sleep.  
+Want a feature? Just ask. 🧠◈
